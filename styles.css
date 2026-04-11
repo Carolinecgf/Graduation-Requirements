@@ -1,7 +1,12 @@
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
-    text-align: center;
-    padding: 20px;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: center;      /* vertical center */
+
     background: #f8f9fa;
     color: #333;
 }
