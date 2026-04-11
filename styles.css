@@ -35,3 +35,7 @@ ul {
 li {
     margin: 10px 0;
 }
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
