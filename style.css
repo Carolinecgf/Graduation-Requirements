@@ -4,7 +4,7 @@ body {
     height: 100vh;
 
     display: flex;
-    justify-content: center;  /* horizontal center */
+    justify-content: top;  /* horizontal center */
     align-items: center;      /* vertical center */
 
     background: #f8f9fa;
