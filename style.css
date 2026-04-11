@@ -3,12 +3,14 @@ body {
     font-family: Arial, sans-serif;
     height: 100vh;
 
-    display: flex;
-    justify-content: top;  /* horizontal center */
-    align-items: center;      /* vertical center */
-
-    background: #f8f9fa;
+     background: #f8f9fa;
     color: #333;
+    
+    display: flex;
+    justify-content: center;  /* horizontal center */
+    align-items: flex-start;      /* vertical center */
+
+    padding-top: 50px;
 }
 
 h1 {
